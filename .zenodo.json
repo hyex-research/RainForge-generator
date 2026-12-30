@@ -1,0 +1,49 @@
+{
+  "title": "RainForge v1.0: an observation-based stochastic space-time precipitation generator (software)",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "description": "Source code of RainForge v1.0, the version described and evaluated in Ma et al., RainForge v1.0: an observation-based stochastic space-time precipitation generator, submitted to Geoscientific Model Development. The archive contains the generator library (rainforge_core) with its test suite, the command-line tools for data preparation, project building, ensemble generation and evaluation, the scripts of every manuscript experiment, figure and table, the user guide and a quick-start example. Input data, run records and results of the manuscript are archived separately (https://doi.org/10.5281/zenodo.25793211).",
+  "creators": [
+    {
+      "name": "Ma, Jun",
+      "affiliation": "King Abdullah University of Science and Technology (KAUST)"
+    },
+    {
+      "name": "Bangalath, Hamza Kunhu",
+      "affiliation": "King Abdullah University of Science and Technology (KAUST)"
+    },
+    {
+      "name": "Wang, Xuetong",
+      "affiliation": "King Abdullah University of Science and Technology (KAUST)"
+    },
+    {
+      "name": "Huser, Raphaël",
+      "affiliation": "King Abdullah University of Science and Technology (KAUST)"
+    },
+    {
+      "name": "Sainsbury-Dale, Matthew",
+      "affiliation": "King Abdullah University of Science and Technology (KAUST)"
+    },
+    {
+      "name": "Beck, Hylke",
+      "affiliation": "King Abdullah University of Science and Technology (KAUST)"
+    }
+  ],
+  "keywords": [
+    "stochastic weather generator",
+    "precipitation",
+    "space-time rainfall",
+    "semi-Markov model",
+    "analog resampling",
+    "GPM IMERG"
+  ],
+  "license": "mit",
+  "related_identifiers": [
+    {
+      "relation": "compiles",
+      "identifier": "10.5281/zenodo.25793211",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+## Exact package versions with which the RainForge v1.0 manuscript results were
+## produced (Linux x86-64). In the development environment Python came from conda
+## and every other package from pip; the pip pins below are that environment's,
+## with the local rainforge packages removed. A few of them (web-API dependencies)
+## are not needed by the generator and are kept so that the record is complete.
+##
+##     conda env create -f environment-lock.yml
+##     conda activate rainforge-v1.0
+##     pip install -e packages/core
+name: rainforge-v1.0
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.15
+  - pip
+  - pip:
+      - annotated-doc==0.0.4
+      - annotated-types==0.7.0
+      - anyio==4.13.0
+      - attrs==26.1.0
+      - beautifulsoup4==4.14.3
+      - bokeh==3.9.0
+      - bottleneck==1.6.0
+      - cartopy==0.25.0
+      - cattrs==26.1.0
+      - certifi==2026.2.25
+      - cftime==1.6.5
+      - charset-normalizer==3.4.6
+      - click==8.3.1
+      - cloudpickle==3.1.2
+      - contourpy==1.3.3
+      - cycler==0.12.1
+      - dask==2026.3.0
+      - distributed==2026.3.0
+      - dnspython==2.8.0
+      - donfig==0.8.1.post1
+      - email-validator==2.3.0
+      - fastapi==0.135.3
+      - fastapi-cli==0.0.24
+      - fastapi-cloud-cli==0.15.1
+      - fastar==0.9.0
+      - flox==0.11.2
+      - fonttools==4.62.1
+      - fsspec==2026.3.0
+      - google-crc32c==1.8.0
+      - h11==0.16.0
+      - h5netcdf==1.8.1
+      - httpcore==1.0.9
+      - httptools==0.7.1
+      - httpx==0.28.1
+      - idna==3.11
+      - importlib-metadata==9.0.0
+      - iniconfig==2.3.0
+      - jinja2==3.1.6
+      - joblib==1.5.3
+      - kiwisolver==1.5.0
+      - llvmlite==0.47.0
+      - locket==1.0.0
+      - lxml==6.0.2
+      - lz4==4.4.5
+      - markdown-it-py==4.0.0
+      - markupsafe==3.0.3
+      - matplotlib==3.10.8
+      - mdurl==0.1.2
+      - msgpack==1.1.2
+      - narwhals==2.18.1
+      - nc-time-axis==1.4.1
+      - netcdf4==1.7.4
+      - numba==0.65.0
+      - numbagg==0.9.4
+      - numcodecs==0.16.5
+      - numpy==2.4.4
+      - numpy-groupies==0.11.3
+      - opt-einsum==3.4.0
+      - pandas==3.0.2
+      - partd==1.4.2
+      - pillow==12.2.0
+      - platformdirs==4.9.4
+      - pluggy==1.6.0
+      - pooch==1.9.0
+      - psutil==7.2.2
+      - pyarrow==23.0.1
+      - pydantic==2.12.5
+      - pydantic-core==2.41.5
+      - pydantic-extra-types==2.11.1
+      - pydantic-settings==2.13.1
+      - pydap==3.5.9
+      - pygments==2.20.0
+      - pyparsing==3.3.2
+      - pyproj==3.7.2
+      - pyshp==3.0.3
+      - pytest==9.0.2
+      - python-dateutil==2.9.0.post0
+      - python-dotenv==1.2.2
+      - python-multipart==0.0.22
+      - python-pptx==1.0.2
+      - pyyaml==6.0.3
+      - requests==2.33.1
+      - requests-cache==1.3.1
+      - rich==14.3.3
+      - rich-toolkit==0.19.7
+      - rignore==0.7.6
+      - scikit-learn==1.8.0
+      - scipy==1.17.1
+      - seaborn==0.13.2
+      - sentry-sdk==2.57.0
+      - shapely==2.1.2
+      - shellingham==1.5.4
+      - six==1.17.0
+      - sortedcontainers==2.4.0
+      - soupsieve==2.8.3
+      - sparse==0.18.0
+      - starlette==1.0.0
+      - tblib==3.2.2
+      - threadpoolctl==3.6.0
+      - toolz==1.1.0
+      - tornado==6.5.5
+      - typer==0.24.1
+      - typing-extensions==4.15.0
+      - typing-inspection==0.4.2
+      - url-normalize==2.2.1
+      - urllib3==2.6.3
+      - uvicorn==0.42.0
+      - uvloop==0.22.1
+      - watchfiles==1.1.1
+      - webob==1.8.9
+      - websockets==16.0
+      - xarray==2026.2.0
+      - xlsxwriter==3.2.9
+      - xyzservices==2026.3.0
+      - zarr==3.1.6
+      - zict==3.0.0
+      - zipp==3.23.0

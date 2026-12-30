@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use RainForge, please cite the paper (preferred-citation) and this software archive."
+title: "RainForge: an observation-based stochastic space-time precipitation generator"
+version: 1.0.0
+date-released: "2026-12-30"
+license: MIT
+repository-code: "https://github.com/hyex-research/RainForge-generator"
+type: software
+authors:
+  - family-names: Ma
+    given-names: Jun
+    affiliation: "Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Arabia"
+  - family-names: Bangalath
+    given-names: Hamza Kunhu
+    affiliation: "Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Arabia"
+  - family-names: Wang
+    given-names: Xuetong
+    affiliation: "Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Arabia"
+  - family-names: Huser
+    given-names: Raphaël
+    affiliation: "Computer, Electrical, and Mathematical Science and Engineering Division, King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Arabia"
+  - family-names: Sainsbury-Dale
+    given-names: Matthew
+    affiliation: "Computer, Electrical, and Mathematical Science and Engineering Division, King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Arabia"
+  - family-names: Beck
+    given-names: Hylke
+    affiliation: "Biological and Environmental Science and Engineering Division, King Abdullah University of Science and Technology (KAUST), Thuwal, Saudi Arabia"
+keywords:
+  - stochastic weather generator
+  - precipitation
+  - space-time rainfall
+  - semi-Markov model
+  - analog resampling
+  - GPM IMERG
+preferred-citation:
+  type: article
+  title: "RainForge v1.0: an observation-based stochastic space-time precipitation generator"
+  journal: "Geoscientific Model Development"
+  status: submitted
+  authors:
+    - family-names: Ma
+      given-names: Jun
+    - family-names: Bangalath
+      given-names: Hamza Kunhu
+    - family-names: Wang
+      given-names: Xuetong
+    - family-names: Huser
+      given-names: Raphaël
+    - family-names: Sainsbury-Dale
+      given-names: Matthew
+    - family-names: Beck
+      given-names: Hylke

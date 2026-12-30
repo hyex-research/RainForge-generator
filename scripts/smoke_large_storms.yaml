@@ -1,0 +1,42 @@
+# End-to-end smoke test of the shipped pipeline with the large-storm rules on
+# (tail rule, transposition, variants, design sets), on the Saudi 3-degree cube.
+input:
+  path: ./data/processed/saudi_hourly.nc
+  variable: precipitation
+  dims: {time: time, y: lat, x: lon}
+  units: mm/h
+output:
+  dir: ./output/smoke_large_storms
+events: {threshold: 0.1, wet_fraction_threshold: 0.02, min_duration_hours: 1, max_gap_hours: 12, min_total_volume: 0.0}
+states:
+  method: kmeans
+  kmeans:
+    n_clusters: 8
+    features: [duration_hours, mean_intensity, peak_intensity, total_volume, wet_area_mean]
+    random_state: 42
+model: {condition_on: month, gap_mode: per_type, min_events: 3, couple_event_attrs: true, condition_start_hour: true, daily_regime: false}
+generation:
+  start_time: "2020-01-01"
+  end_time: "2020-12-31T23:00"
+  seed: 42
+  members: 2
+  retrieval:
+    match_event_type: true
+    month_window: 1
+    features: [duration_hours, total_volume, peak_intensity, mean_intensity, wet_area_mean]
+    top_k: 15
+    selection_strategy: nearest
+  max_intensity_scale: 5.0
+  tail_rule: {enabled: true}
+  transposition: {mode: tail}
+  augmentation: {mode: tail}
+evaluation:
+  enabled: true
+  obs_window: {start: "2001-01-01", end: "2024-12-31T23:00"}
+  figures: false
+areal_evt:
+  enabled: true
+  design_return_periods: [100]
+  n_templates: 20
+  write_fields: false
+  seed: 0

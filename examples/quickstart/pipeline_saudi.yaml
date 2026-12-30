@@ -1,0 +1,47 @@
+# Single-run pipeline (scripts/run_pipeline.py) on the quick-start record.
+#   python scripts/run_pipeline.py -c examples/quickstart/pipeline_saudi.yaml
+# Event extraction and typing as in the paper; generation and evaluation of three
+# synthetic years of 2020 against the full 2001-2024 record. Every option is
+# documented in docs/pipeline_reference.md and scripts/pipeline_config.example.yaml.
+input:
+  path: ./examples/quickstart/data/saudi_hourly.nc
+  variable: precipitation
+  dims: {time: time, y: lat, x: lon}
+  units: mm/h
+  dataset:
+    product: GPM IMERG Final Run
+    version: V07 (GPM_3IMERGHH)
+    doi: 10.5067/GPM/IMERG/3B-HH/07
+    provider: NASA GES DISC
+    bbox_w_s_e_n: [45.0, 23.5, 48.0, 26.5]
+    period: 2001-01-01 to 2024-12-31
+    note: hourly accumulations aggregated from half-hourly IMERG
+output:
+  dir: ./output/pipeline_saudi
+events:
+  threshold: 0.1
+  wet_fraction_threshold: 0.02
+  min_duration_hours: 1
+  max_gap_hours: 12
+  min_total_volume: 0.0
+states:
+  method: kmeans
+  kmeans:
+    n_clusters: 8
+model:
+  condition_on: month
+  couple_event_attrs: true
+  condition_start_hour: true
+generation:
+  start_time: "2020-01-01"
+  end_time: "2020-12-31T23:00"
+  seed: 42
+  members: 3
+  retrieval:
+    top_k: 15
+    selection_strategy: nearest
+evaluation:
+  enabled: true
+  obs_window:
+    start: "2001-01-01"
+    end: "2024-12-31T23:00"

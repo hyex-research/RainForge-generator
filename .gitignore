@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# run outputs
+output/
+# a project built by the quick start or by scripts/bootstrap_project.py
+projects/
+# the data record, when unpacked into the repository root (anchored: examples/quickstart/data/ is part of the repository)
+/data/
+/data_record/
+/audit/rainforge_v1/
+/check_project_rebuild.py
+/rebuild_projects.sh
+/audit/revision/runs*/
+/audit/revision/results_*/
+/audit/revision/x6/
+/audit/revision/v6_plan/
+/audit/revision/*.md
+/paper/v6/source_data/
+/paper/v6/audit/*.json
+/paper/v6/audit/*.csv
+/paper/v6/figures/
+/paper/v6/tables/
+/paper/v6/audit/figure_qa/
